@@ -1,10 +1,23 @@
 const cache = new Map<string, Ref>()
 const writeSchedulers = new Map<string, () => void>()
+const writeFlushers = new Map<string, () => boolean>()
 
 export function _scheduleWrite(key: string): void {
   writeSchedulers.get(key)?.()
 }
 
+/**
+ * Write this tab's pending value for `key` now. False means the write failed, so
+ * storage is older than what the tab holds in memory.
+ */
+export function flushPendingWrite(key: string): boolean {
+  return writeFlushers.get(key)?.() ?? true
+}
+
+/**
+ * One shared ref per key, saved 500 ms after a change. It outlives the component
+ * that asked first, so its watcher runs in a detached effect scope.
+ */
 export function useLocalStorage<T>(key: string, defaultValue: T): Ref<T> {
   if (cache.has(key)) return cache.get(key) as Ref<T>
 
@@ -22,14 +35,16 @@ export function useLocalStorage<T>(key: string, defaultValue: T): Ref<T> {
     }
   }
 
-  function write(value: T): void {
+  function write(value: T): boolean {
     try {
       localStorage.setItem(key, JSON.stringify(value))
+      return true
     }
     catch (e) {
       if (e instanceof DOMException && e.name === 'QuotaExceededError') {
         console.warn(`[useLocalStorage] Storage quota exceeded for key "${key}"`)
       }
+      return false
     }
   }
 
@@ -43,19 +58,21 @@ export function useLocalStorage<T>(key: string, defaultValue: T): Ref<T> {
     }, 500)
   }
 
-  function flushWrite(): void {
-    if (writeTimeout) {
-      clearTimeout(writeTimeout)
-      writeTimeout = null
-      write(data.value)
-    }
+  function flushWrite(): boolean {
+    if (!writeTimeout) return true
+    clearTimeout(writeTimeout)
+    writeTimeout = null
+    return write(data.value)
   }
 
   writeSchedulers.set(key, scheduleWrite)
+  writeFlushers.set(key, flushWrite)
 
-  watch(data, () => {
-    scheduleWrite()
-  }, { deep: true })
+  effectScope(true).run(() => {
+    watch(data, () => {
+      scheduleWrite()
+    }, { deep: true })
+  })
 
   if (import.meta.client) {
     window.addEventListener('beforeunload', flushWrite)
@@ -73,4 +90,5 @@ export function useLocalStorage<T>(key: string, defaultValue: T): Ref<T> {
 export function _resetLocalStorage() {
   cache.clear()
   writeSchedulers.clear()
+  writeFlushers.clear()
 }

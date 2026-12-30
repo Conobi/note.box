@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { nextTick } from 'vue'
-import { useLocalStorage, _resetLocalStorage } from '~/composables/useLocalStorage'
+import { effectScope, nextTick } from 'vue'
+import { useLocalStorage, flushPendingWrite, _resetLocalStorage } from '~/composables/useLocalStorage'
 
 describe('useLocalStorage', () => {
   beforeEach(() => {
@@ -103,5 +103,35 @@ describe('useLocalStorage', () => {
     expect(localStorage.getItem('test-key')).toBeNull()
     vi.advanceTimersByTime(500)
     expect(JSON.parse(localStorage.getItem('test-key')!)).toBe('third')
+  })
+})
+
+describe('useLocalStorage beyond its first caller', () => {
+  beforeEach(() => {
+    vi.useFakeTimers()
+    _resetLocalStorage()
+    localStorage.clear()
+  })
+
+  afterEach(() => {
+    vi.useRealTimers()
+  })
+
+  it('keeps writing after the first caller scope is disposed', async () => {
+    const scope = effectScope()
+    const data = scope.run(() => useLocalStorage('test-key', 'initial'))!
+    scope.stop()
+    data.value = 'updated'
+    await nextTick()
+    vi.advanceTimersByTime(500)
+    expect(JSON.parse(localStorage.getItem('test-key')!)).toBe('updated')
+  })
+
+  it('flushes a pending write on demand', async () => {
+    const data = useLocalStorage('test-key', 'initial')
+    data.value = 'updated'
+    await nextTick()
+    expect(flushPendingWrite('test-key')).toBe(true)
+    expect(JSON.parse(localStorage.getItem('test-key')!)).toBe('updated')
   })
 })
