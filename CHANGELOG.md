@@ -1,5 +1,11 @@
 # note.box
 
+## 0.6.0
+
+### Minor Changes
+
+- 035f4b2: note.box is now at notes.cono.bi. Opening the old address offers to move your notes and settings there in one click, or to download a backup, until January 5, 2027. Settings can now import a backup.
+
 ## 0.5.0
 
 ### Minor Changes
