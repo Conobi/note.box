@@ -27,23 +27,11 @@ export function useNotes() {
   )
 
   function generateUniqueSlug(title: string, excludeId?: string): string {
-    const baseSlug = !title
-      ? `untitled-${new Date().toISOString().slice(0, 10)}`
-      : slugify(title)
-
-    const otherNotes = excludeId
+    const others = excludeId
       ? notes.value.filter(n => n.id !== excludeId)
       : notes.value
 
-    const existingSlugs = new Set(otherNotes.map(n => n.slug))
-
-    if (!existingSlugs.has(baseSlug)) return baseSlug
-
-    let counter = 2
-    while (existingSlugs.has(`${baseSlug}-${counter}`)) {
-      counter++
-    }
-    return `${baseSlug}-${counter}`
+    return uniqueSlug(title, new Set(others.map(n => n.slug)))
   }
 
   function create(): Note {
