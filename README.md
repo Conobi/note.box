@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://note.box">
+  <a href="https://notes.cono.bi">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="public/logo-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="public/logo-light.svg">
