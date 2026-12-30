@@ -79,7 +79,13 @@
     "copyFormat": "복사 형식",
     "copyFormatHtml": "HTML",
     "copyFormatMarkdown": "Markdown",
-    "copyFormatDescription": "HTML은 Docs, Word, Teams에 적합합니다. Markdown은 GitHub, Telegram에 적합합니다."
+    "copyFormatDescription": "HTML은 Docs, Word, Teams에 적합합니다. Markdown은 GitHub, Telegram에 적합합니다.",
+    "importBackup": "백업 가져오기",
+    "importDescription": "백업 파일의 노트를 추가합니다. 기존 노트는 유지됩니다.",
+    "importDone": "추가한 노트: {count}",
+    "importLeftOut": "가져오지 않은 노트: {count}",
+    "importInvalid": "이 파일은 note.box 백업이 아닙니다.",
+    "importStorage": "노트를 저장하지 못했습니다."
   },
   "date": {
     "yesterday": "어제"
@@ -93,5 +99,36 @@
     "notFound": "페이지를 찾을 수 없습니다.",
     "generic": "문제가 발생했습니다.",
     "backHome": "노트로 돌아가기"
+  },
+  "move": {
+    "title": "note.box가 notes.cono.bi로 이전합니다",
+    "body": "노트는 이 브라우저에 이 주소 전용으로 저장되어 있습니다. 보관하려면 새 주소로 옮기세요.",
+    "deadline": "{date} 전에 옮기세요.",
+    "count": "옮길 노트: {count}",
+    "move": "내 노트 옮기기",
+    "moving": "노트를 옮기는 중…",
+    "download": "백업 다운로드",
+    "share": "백업 공유",
+    "closeTabs": "옮기기 전에 다른 note.box 탭을 닫으세요.",
+    "blocked": "브라우저가 새 창을 차단했습니다. 팝업을 허용하고 다시 시도하거나, 백업을 다운로드해 notes.cono.bi의 설정에서 가져오세요.",
+    "timeout": "notes.cono.bi가 응답하지 않았습니다. 아무것도 삭제되지 않았습니다. 다시 시도하거나 백업을 다운로드하세요.",
+    "invalid": "notes.cono.bi에서 노트를 읽지 못했습니다. 아무것도 삭제되지 않았습니다.",
+    "storage": "notes.cono.bi에서 노트를 저장하지 못했습니다. 아무것도 삭제되지 않았습니다.",
+    "kept": "일부 노트가 아직 여기에 있습니다. 다시 옮기거나 백업을 다운로드하세요.",
+    "unreadable": "노트를 읽을 수 없습니다. 아무것도 삭제되지 않았습니다. 사본을 보관하려면 원본 데이터를 다운로드하세요.",
+    "downloadRaw": "원본 데이터 다운로드",
+    "done": "노트가 이제 notes.cono.bi에 있습니다.",
+    "bookmark": "새 주소를 북마크하세요.",
+    "open": "notes.cono.bi 열기",
+    "backupOnly": "노트를 옮기려면 백업을 다운로드한 다음 notes.cono.bi의 설정에서 가져오세요."
+  },
+  "receive": {
+    "waiting": "노트를 받는 중…",
+    "moved": "옮긴 노트: {count}",
+    "leftOut": "가져오지 않은 노트: {count}",
+    "storage": "여기에 노트를 저장하지 못했습니다. 아무것도 삭제되지 않았습니다.",
+    "invalid": "여기에서 노트를 읽지 못했습니다. 아무것도 삭제되지 않았습니다.",
+    "timeout": "도착한 노트가 없습니다. 아무것도 삭제되지 않았습니다.",
+    "open": "내 노트 열기"
   }
 }

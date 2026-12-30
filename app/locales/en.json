@@ -79,7 +79,13 @@
     "copyFormat": "Copy format",
     "copyFormatHtml": "HTML",
     "copyFormatMarkdown": "Markdown",
-    "copyFormatDescription": "HTML works best for Docs, Word, Teams. Markdown works best for GitHub, Telegram."
+    "copyFormatDescription": "HTML works best for Docs, Word, Teams. Markdown works best for GitHub, Telegram.",
+    "importBackup": "Import a backup",
+    "importDescription": "Add the notes from a backup file. Notes already here are kept.",
+    "importDone": "Notes added: {count}",
+    "importLeftOut": "Notes left out: {count}",
+    "importInvalid": "This file is not a note.box backup.",
+    "importStorage": "The notes could not be saved."
   },
   "date": {
     "yesterday": "Yesterday"
@@ -93,5 +99,36 @@
     "notFound": "This page doesn't exist.",
     "generic": "Something went wrong.",
     "backHome": "Back to notes"
+  },
+  "move": {
+    "title": "note.box is moving to notes.cono.bi",
+    "body": "Your notes are saved in this browser, for this address only. Move them to the new address to keep them.",
+    "deadline": "Move them before {date}.",
+    "count": "Notes to move: {count}",
+    "move": "Move my notes",
+    "moving": "Moving your notes…",
+    "download": "Download a backup",
+    "share": "Share a backup",
+    "closeTabs": "Close other note.box tabs before moving.",
+    "blocked": "Your browser blocked the new window. Allow pop-ups and try again, or download a backup and import it in Settings on notes.cono.bi.",
+    "timeout": "notes.cono.bi did not answer. Nothing was deleted. Try again, or download a backup.",
+    "invalid": "notes.cono.bi could not read your notes. Nothing was deleted.",
+    "storage": "notes.cono.bi could not save your notes. Nothing was deleted.",
+    "kept": "Some notes are still here. Try moving them again, or download a backup.",
+    "unreadable": "Your notes could not be read. Nothing was deleted. Download the raw data to keep a copy.",
+    "downloadRaw": "Download the raw data",
+    "done": "Your notes are now at notes.cono.bi.",
+    "bookmark": "Bookmark the new address.",
+    "open": "Open notes.cono.bi",
+    "backupOnly": "To move your notes, download a backup, then import it in Settings on notes.cono.bi."
+  },
+  "receive": {
+    "waiting": "Receiving your notes…",
+    "moved": "Notes moved: {count}",
+    "leftOut": "Notes left out: {count}",
+    "storage": "Your notes could not be saved here. Nothing was deleted.",
+    "invalid": "Your notes could not be read here. Nothing was deleted.",
+    "timeout": "No notes arrived. Nothing was deleted.",
+    "open": "Open your notes"
   }
 }

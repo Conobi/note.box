@@ -79,7 +79,13 @@
     "copyFormat": "Formato de cópia",
     "copyFormatHtml": "HTML",
     "copyFormatMarkdown": "Markdown",
-    "copyFormatDescription": "HTML funciona melhor para Docs, Word, Teams. Markdown funciona melhor para GitHub, Telegram."
+    "copyFormatDescription": "HTML funciona melhor para Docs, Word, Teams. Markdown funciona melhor para GitHub, Telegram.",
+    "importBackup": "Importar um backup",
+    "importDescription": "Adiciona as notas de um arquivo de backup. As notas que já estão aqui são mantidas.",
+    "importDone": "Notas adicionadas: {count}",
+    "importLeftOut": "Notas não importadas: {count}",
+    "importInvalid": "Este arquivo não é um backup do note.box.",
+    "importStorage": "Não foi possível salvar as notas."
   },
   "date": {
     "yesterday": "Ontem"
@@ -93,5 +99,36 @@
     "notFound": "Esta página não existe.",
     "generic": "Algo deu errado.",
     "backHome": "Voltar às notas"
+  },
+  "move": {
+    "title": "note.box está mudando para notes.cono.bi",
+    "body": "Suas notas estão salvas neste navegador, apenas para este endereço. Mova-as para o novo endereço para mantê-las.",
+    "deadline": "Mova-as antes de {date}.",
+    "count": "Notas para mover: {count}",
+    "move": "Mover minhas notas",
+    "moving": "Movendo suas notas…",
+    "download": "Baixar um backup",
+    "share": "Compartilhar um backup",
+    "closeTabs": "Feche as outras abas do note.box antes de mover.",
+    "blocked": "Seu navegador bloqueou a nova janela. Permita pop-ups e tente novamente, ou baixe um backup e importe-o nas configurações de notes.cono.bi.",
+    "timeout": "notes.cono.bi não respondeu. Nada foi excluído. Tente novamente ou baixe um backup.",
+    "invalid": "notes.cono.bi não conseguiu ler suas notas. Nada foi excluído.",
+    "storage": "notes.cono.bi não conseguiu salvar suas notas. Nada foi excluído.",
+    "kept": "Algumas notas ainda estão aqui. Tente movê-las novamente ou baixe um backup.",
+    "unreadable": "Não foi possível ler suas notas. Nada foi excluído. Baixe os dados brutos para guardar uma cópia.",
+    "downloadRaw": "Baixar os dados brutos",
+    "done": "Suas notas agora estão em notes.cono.bi.",
+    "bookmark": "Salve o novo endereço nos favoritos.",
+    "open": "Abrir notes.cono.bi",
+    "backupOnly": "Para mover suas notas, baixe um backup e importe-o nas configurações de notes.cono.bi."
+  },
+  "receive": {
+    "waiting": "Recebendo suas notas…",
+    "moved": "Notas movidas: {count}",
+    "leftOut": "Notas não importadas: {count}",
+    "storage": "Não foi possível salvar suas notas aqui. Nada foi excluído.",
+    "invalid": "Não foi possível ler suas notas aqui. Nada foi excluído.",
+    "timeout": "Nenhuma nota chegou. Nada foi excluído.",
+    "open": "Abrir suas notas"
   }
 }

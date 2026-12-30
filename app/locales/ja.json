@@ -79,7 +79,13 @@
     "copyFormat": "コピー形式",
     "copyFormatHtml": "HTML",
     "copyFormatMarkdown": "Markdown",
-    "copyFormatDescription": "HTMLはDocs、Word、Teamsに最適です。MarkdownはGitHub、Telegramに最適です。"
+    "copyFormatDescription": "HTMLはDocs、Word、Teamsに最適です。MarkdownはGitHub、Telegramに最適です。",
+    "importBackup": "バックアップを読み込む",
+    "importDescription": "バックアップファイルのノートを追加します。今あるノートは残ります。",
+    "importDone": "追加したノート：{count}",
+    "importLeftOut": "読み込まなかったノート：{count}",
+    "importInvalid": "このファイルは note.box のバックアップではありません。",
+    "importStorage": "ノートを保存できませんでした。"
   },
   "date": {
     "yesterday": "昨日"
@@ -93,5 +99,36 @@
     "notFound": "ページが見つかりません。",
     "generic": "エラーが発生しました。",
     "backHome": "ノートに戻る"
+  },
+  "move": {
+    "title": "note.box は notes.cono.bi に移転します",
+    "body": "ノートはこのブラウザに、このアドレス専用で保存されています。残すには新しいアドレスに移してください。",
+    "deadline": "{date}までに移してください。",
+    "count": "移すノート：{count}",
+    "move": "ノートを移す",
+    "moving": "ノートを移しています…",
+    "download": "バックアップをダウンロード",
+    "share": "バックアップを共有",
+    "closeTabs": "移す前に、ほかの note.box のタブを閉じてください。",
+    "blocked": "ブラウザが新しいウィンドウをブロックしました。ポップアップを許可してもう一度試すか、バックアップをダウンロードして notes.cono.bi の設定で読み込んでください。",
+    "timeout": "notes.cono.bi から応答がありません。何も削除されていません。もう一度試すか、バックアップをダウンロードしてください。",
+    "invalid": "notes.cono.bi でノートを読み取れませんでした。何も削除されていません。",
+    "storage": "notes.cono.bi でノートを保存できませんでした。何も削除されていません。",
+    "kept": "一部のノートがまだここにあります。もう一度移すか、バックアップをダウンロードしてください。",
+    "unreadable": "ノートを読み取れませんでした。何も削除されていません。コピーを残すには生データをダウンロードしてください。",
+    "downloadRaw": "生データをダウンロード",
+    "done": "ノートは notes.cono.bi に移りました。",
+    "bookmark": "新しいアドレスをブックマークしてください。",
+    "open": "notes.cono.bi を開く",
+    "backupOnly": "ノートを移すには、バックアップをダウンロードして notes.cono.bi の設定で読み込んでください。"
+  },
+  "receive": {
+    "waiting": "ノートを受け取っています…",
+    "moved": "移したノート：{count}",
+    "leftOut": "読み込まなかったノート：{count}",
+    "storage": "ここにノートを保存できませんでした。何も削除されていません。",
+    "invalid": "ここでノートを読み取れませんでした。何も削除されていません。",
+    "timeout": "ノートが届きませんでした。何も削除されていません。",
+    "open": "ノートを開く"
   }
 }

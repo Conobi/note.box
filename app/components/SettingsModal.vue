@@ -9,6 +9,10 @@ const { setLocale } = useI18n()
 const { font, colorScheme, locale: appLocale, copyFormat } = useAppSettings()
 const { notes } = useNotes()
 const exporting = ref(false)
+const importing = ref(false)
+const fileInput = ref<HTMLInputElement | null>(null)
+const toast = useToast()
+const { importBackup } = useNoteImport()
 
 interface FontOption {
   label: string
@@ -66,6 +70,41 @@ async function handleExport() {
   }
   finally {
     exporting.value = false
+  }
+}
+
+/** A file that is not JSON is reported like any other file that is not a backup. */
+async function readJson(file: File): Promise<unknown> {
+  try {
+    return JSON.parse(await file.text())
+  }
+  catch {
+    return null
+  }
+}
+
+async function handleImport(event: Event) {
+  const input = event.target as HTMLInputElement
+  const file = input.files?.[0]
+  if (!file) return
+
+  importing.value = true
+  try {
+    const result = await importBackup(await readJson(file))
+    if (!result.ok) {
+      const title = result.reason === 'invalid' ? t('settings.importInvalid') : t('settings.importStorage')
+      toast.add({ title, color: 'error' })
+      return
+    }
+    toast.add({
+      title: t('settings.importDone', { count: result.added }),
+      description: result.leftOut ? t('settings.importLeftOut', { count: result.leftOut }) : undefined,
+    })
+  }
+  finally {
+    importing.value = false
+    // Lets the same file be picked again.
+    input.value = ''
   }
 }
 </script>
@@ -334,6 +373,21 @@ async function handleExport() {
           />
           <p class="text-xs text-dimmed mt-2 px-1">
             {{ t('settings.exportDescription') }}
+          </p>
+          <UButton
+            class="mt-3"
+            icon="i-lucide-upload"
+            :label="t('settings.importBackup')"
+            variant="soft"
+            color="neutral"
+            size="sm"
+            block
+            :loading="importing"
+            @click="fileInput?.click()"
+          />
+          <input ref="fileInput" type="file" accept=".json,application/json" class="hidden" @change="handleImport">
+          <p class="text-xs text-dimmed mt-2 px-1">
+            {{ t('settings.importDescription') }}
           </p>
         </div>
       </div>

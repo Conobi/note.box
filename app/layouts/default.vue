@@ -48,8 +48,7 @@ defineShortcuts({
   },
 })
 
-const RTL_LOCALES = new Set(['ar'])
-const isRtl = computed(() => RTL_LOCALES.has(appLocale.value))
+const isRtl = computed(() => textDirection(appLocale.value) === 'rtl')
 
 useSwipeGesture(sidebarOpen, settingsOpen, isRtl)
 

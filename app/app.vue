@@ -2,13 +2,14 @@
 const { locale } = useAppSettings()
 const colorMode = useColorMode()
 
-const RTL_LOCALES = new Set(['ar'])
+// The old address shows only the moving notice: the editor must never run there.
+const isOldAddress = import.meta.client && location.origin === OLD_ORIGIN
 
 useHead({
   titleTemplate: (title?: string) => title ? `${title} - note.box` : 'note.box',
   htmlAttrs: {
     lang: () => locale.value,
-    dir: () => RTL_LOCALES.has(locale.value) ? 'rtl' : 'ltr',
+    dir: () => textDirection(locale.value),
   },
   meta: [
     { name: 'description', content: 'A minimal, distraction-free note-taking app.' },
@@ -25,7 +26,8 @@ useHead({
 
 <template>
   <UApp :tooltip="{ delayDuration: 150 }">
-    <NuxtLayout>
+    <MovingNotice v-if="isOldAddress" />
+    <NuxtLayout v-else>
       <NuxtPage />
     </NuxtLayout>
   </UApp>

@@ -79,7 +79,13 @@
     "copyFormat": "复制格式",
     "copyFormatHtml": "HTML",
     "copyFormatMarkdown": "Markdown",
-    "copyFormatDescription": "HTML 适用于 Docs、Word、Teams。Markdown 适用于 GitHub、Telegram。"
+    "copyFormatDescription": "HTML 适用于 Docs、Word、Teams。Markdown 适用于 GitHub、Telegram。",
+    "importBackup": "导入备份",
+    "importDescription": "添加备份文件中的笔记。已有的笔记会保留。",
+    "importDone": "已添加的笔记：{count}",
+    "importLeftOut": "未导入的笔记：{count}",
+    "importInvalid": "此文件不是 note.box 备份。",
+    "importStorage": "无法保存笔记。"
   },
   "date": {
     "yesterday": "昨天"
@@ -93,5 +99,36 @@
     "notFound": "页面不存在。",
     "generic": "出了点问题。",
     "backHome": "返回笔记"
+  },
+  "move": {
+    "title": "note.box 正在迁移到 notes.cono.bi",
+    "body": "你的笔记保存在此浏览器中，仅限此网址。请将它们移到新网址以便保留。",
+    "deadline": "请在{date}之前移动。",
+    "count": "待移动的笔记：{count}",
+    "move": "移动我的笔记",
+    "moving": "正在移动笔记…",
+    "download": "下载备份",
+    "share": "分享备份",
+    "closeTabs": "移动前请关闭其他 note.box 标签页。",
+    "blocked": "浏览器阻止了新窗口。请允许弹出窗口后重试，或下载备份并在 notes.cono.bi 的设置中导入。",
+    "timeout": "notes.cono.bi 没有响应。未删除任何内容。请重试或下载备份。",
+    "invalid": "notes.cono.bi 无法读取你的笔记。未删除任何内容。",
+    "storage": "notes.cono.bi 无法保存你的笔记。未删除任何内容。",
+    "kept": "部分笔记仍在此处。请再次移动，或下载备份。",
+    "unreadable": "无法读取你的笔记。未删除任何内容。请下载原始数据以保留副本。",
+    "downloadRaw": "下载原始数据",
+    "done": "你的笔记现在位于 notes.cono.bi。",
+    "bookmark": "请将新网址加入书签。",
+    "open": "打开 notes.cono.bi",
+    "backupOnly": "要移动笔记，请下载备份，然后在 notes.cono.bi 的设置中导入。"
+  },
+  "receive": {
+    "waiting": "正在接收笔记…",
+    "moved": "已移动的笔记：{count}",
+    "leftOut": "未导入的笔记：{count}",
+    "storage": "无法在此保存你的笔记。未删除任何内容。",
+    "invalid": "无法在此读取你的笔记。未删除任何内容。",
+    "timeout": "没有收到笔记。未删除任何内容。",
+    "open": "打开笔记"
   }
 }

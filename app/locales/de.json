@@ -79,7 +79,13 @@
     "copyFormat": "Kopierformat",
     "copyFormatHtml": "HTML",
     "copyFormatMarkdown": "Markdown",
-    "copyFormatDescription": "HTML funktioniert am besten für Docs, Word, Teams. Markdown funktioniert am besten für GitHub, Telegram."
+    "copyFormatDescription": "HTML funktioniert am besten für Docs, Word, Teams. Markdown funktioniert am besten für GitHub, Telegram.",
+    "importBackup": "Sicherung importieren",
+    "importDescription": "Fügt die Notizen aus einer Sicherungsdatei hinzu. Vorhandene Notizen bleiben erhalten.",
+    "importDone": "Hinzugefügte Notizen: {count}",
+    "importLeftOut": "Ausgelassene Notizen: {count}",
+    "importInvalid": "Diese Datei ist keine note.box-Sicherung.",
+    "importStorage": "Die Notizen konnten nicht gespeichert werden."
   },
   "date": {
     "yesterday": "Gestern"
@@ -93,5 +99,36 @@
     "notFound": "Diese Seite existiert nicht.",
     "generic": "Etwas ist schiefgelaufen.",
     "backHome": "Zurück zu den Notizen"
+  },
+  "move": {
+    "title": "note.box zieht zu notes.cono.bi um",
+    "body": "Deine Notizen sind in diesem Browser gespeichert, nur für diese Adresse. Verschiebe sie zur neuen Adresse, um sie zu behalten.",
+    "deadline": "Verschiebe sie vor dem {date}.",
+    "count": "Notizen zum Verschieben: {count}",
+    "move": "Meine Notizen verschieben",
+    "moving": "Notizen werden verschoben…",
+    "download": "Sicherung herunterladen",
+    "share": "Sicherung teilen",
+    "closeTabs": "Schließe vor dem Verschieben andere note.box-Tabs.",
+    "blocked": "Dein Browser hat das neue Fenster blockiert. Erlaube Pop-ups und versuche es erneut, oder lade eine Sicherung herunter und importiere sie in den Einstellungen von notes.cono.bi.",
+    "timeout": "notes.cono.bi hat nicht geantwortet. Nichts wurde gelöscht. Versuche es erneut oder lade eine Sicherung herunter.",
+    "invalid": "notes.cono.bi konnte deine Notizen nicht lesen. Nichts wurde gelöscht.",
+    "storage": "notes.cono.bi konnte deine Notizen nicht speichern. Nichts wurde gelöscht.",
+    "kept": "Einige Notizen sind noch hier. Verschiebe sie erneut oder lade eine Sicherung herunter.",
+    "unreadable": "Deine Notizen konnten nicht gelesen werden. Nichts wurde gelöscht. Lade die Rohdaten herunter, um eine Kopie zu behalten.",
+    "downloadRaw": "Rohdaten herunterladen",
+    "done": "Deine Notizen sind jetzt auf notes.cono.bi.",
+    "bookmark": "Setze ein Lesezeichen für die neue Adresse.",
+    "open": "notes.cono.bi öffnen",
+    "backupOnly": "Um deine Notizen zu verschieben, lade eine Sicherung herunter und importiere sie in den Einstellungen von notes.cono.bi."
+  },
+  "receive": {
+    "waiting": "Notizen werden empfangen…",
+    "moved": "Verschobene Notizen: {count}",
+    "leftOut": "Ausgelassene Notizen: {count}",
+    "storage": "Deine Notizen konnten hier nicht gespeichert werden. Nichts wurde gelöscht.",
+    "invalid": "Deine Notizen konnten hier nicht gelesen werden. Nichts wurde gelöscht.",
+    "timeout": "Es sind keine Notizen angekommen. Nichts wurde gelöscht.",
+    "open": "Deine Notizen öffnen"
   }
 }

@@ -79,7 +79,13 @@
     "copyFormat": "Format de copie",
     "copyFormatHtml": "HTML",
     "copyFormatMarkdown": "Markdown",
-    "copyFormatDescription": "HTML fonctionne mieux pour Docs, Word, Teams. Markdown fonctionne mieux pour GitHub, Telegram."
+    "copyFormatDescription": "HTML fonctionne mieux pour Docs, Word, Teams. Markdown fonctionne mieux pour GitHub, Telegram.",
+    "importBackup": "Importer une sauvegarde",
+    "importDescription": "Ajoute les notes d'un fichier de sauvegarde. Les notes déjà présentes sont conservées.",
+    "importDone": "Notes ajoutées : {count}",
+    "importLeftOut": "Notes non importées : {count}",
+    "importInvalid": "Ce fichier n'est pas une sauvegarde note.box.",
+    "importStorage": "Impossible d'enregistrer les notes."
   },
   "date": {
     "yesterday": "Hier"
@@ -93,5 +99,36 @@
     "notFound": "Cette page n'existe pas.",
     "generic": "Une erreur est survenue.",
     "backHome": "Retour aux notes"
+  },
+  "move": {
+    "title": "note.box déménage vers notes.cono.bi",
+    "body": "Vos notes sont enregistrées dans ce navigateur, pour cette adresse uniquement. Déplacez-les vers la nouvelle adresse pour les garder.",
+    "deadline": "Déplacez-les avant le {date}.",
+    "count": "Notes à déplacer : {count}",
+    "move": "Déplacer mes notes",
+    "moving": "Déplacement de vos notes…",
+    "download": "Télécharger une sauvegarde",
+    "share": "Partager une sauvegarde",
+    "closeTabs": "Fermez les autres onglets note.box avant le déplacement.",
+    "blocked": "Votre navigateur a bloqué la nouvelle fenêtre. Autorisez les fenêtres pop-up et réessayez, ou téléchargez une sauvegarde et importez-la dans les paramètres de notes.cono.bi.",
+    "timeout": "notes.cono.bi n'a pas répondu. Rien n'a été supprimé. Réessayez, ou téléchargez une sauvegarde.",
+    "invalid": "notes.cono.bi n'a pas pu lire vos notes. Rien n'a été supprimé.",
+    "storage": "notes.cono.bi n'a pas pu enregistrer vos notes. Rien n'a été supprimé.",
+    "kept": "Certaines notes sont encore ici. Essayez de les déplacer à nouveau, ou téléchargez une sauvegarde.",
+    "unreadable": "Impossible de lire vos notes. Rien n'a été supprimé. Téléchargez les données brutes pour en garder une copie.",
+    "downloadRaw": "Télécharger les données brutes",
+    "done": "Vos notes sont maintenant sur notes.cono.bi.",
+    "bookmark": "Ajoutez la nouvelle adresse à vos favoris.",
+    "open": "Ouvrir notes.cono.bi",
+    "backupOnly": "Pour déplacer vos notes, téléchargez une sauvegarde, puis importez-la dans les paramètres de notes.cono.bi."
+  },
+  "receive": {
+    "waiting": "Réception de vos notes…",
+    "moved": "Notes déplacées : {count}",
+    "leftOut": "Notes non importées : {count}",
+    "storage": "Impossible d'enregistrer vos notes ici. Rien n'a été supprimé.",
+    "invalid": "Impossible de lire vos notes ici. Rien n'a été supprimé.",
+    "timeout": "Aucune note n'est arrivée. Rien n'a été supprimé.",
+    "open": "Ouvrir vos notes"
   }
 }

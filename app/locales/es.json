@@ -79,7 +79,13 @@
     "copyFormat": "Formato de copia",
     "copyFormatHtml": "HTML",
     "copyFormatMarkdown": "Markdown",
-    "copyFormatDescription": "HTML funciona mejor para Docs, Word, Teams. Markdown funciona mejor para GitHub, Telegram."
+    "copyFormatDescription": "HTML funciona mejor para Docs, Word, Teams. Markdown funciona mejor para GitHub, Telegram.",
+    "importBackup": "Importar una copia",
+    "importDescription": "Añade las notas de un archivo de copia de seguridad. Las notas que ya están se conservan.",
+    "importDone": "Notas añadidas: {count}",
+    "importLeftOut": "Notas no importadas: {count}",
+    "importInvalid": "Este archivo no es una copia de note.box.",
+    "importStorage": "No se pudieron guardar las notas."
   },
   "date": {
     "yesterday": "Ayer"
@@ -93,5 +99,36 @@
     "notFound": "Esta página no existe.",
     "generic": "Algo salió mal.",
     "backHome": "Volver a las notas"
+  },
+  "move": {
+    "title": "note.box se muda a notes.cono.bi",
+    "body": "Tus notas están guardadas en este navegador, solo para esta dirección. Muévelas a la nueva dirección para conservarlas.",
+    "deadline": "Muévelas antes del {date}.",
+    "count": "Notas por mover: {count}",
+    "move": "Mover mis notas",
+    "moving": "Moviendo tus notas…",
+    "download": "Descargar una copia",
+    "share": "Compartir una copia",
+    "closeTabs": "Cierra las demás pestañas de note.box antes de mover.",
+    "blocked": "Tu navegador bloqueó la nueva ventana. Permite las ventanas emergentes e inténtalo de nuevo, o descarga una copia e impórtala en los ajustes de notes.cono.bi.",
+    "timeout": "notes.cono.bi no respondió. No se eliminó nada. Inténtalo de nuevo o descarga una copia.",
+    "invalid": "notes.cono.bi no pudo leer tus notas. No se eliminó nada.",
+    "storage": "notes.cono.bi no pudo guardar tus notas. No se eliminó nada.",
+    "kept": "Algunas notas siguen aquí. Intenta moverlas de nuevo o descarga una copia.",
+    "unreadable": "No se pudieron leer tus notas. No se eliminó nada. Descarga los datos sin procesar para conservar una copia.",
+    "downloadRaw": "Descargar los datos sin procesar",
+    "done": "Tus notas están ahora en notes.cono.bi.",
+    "bookmark": "Guarda la nueva dirección en tus marcadores.",
+    "open": "Abrir notes.cono.bi",
+    "backupOnly": "Para mover tus notas, descarga una copia e impórtala en los ajustes de notes.cono.bi."
+  },
+  "receive": {
+    "waiting": "Recibiendo tus notas…",
+    "moved": "Notas movidas: {count}",
+    "leftOut": "Notas no importadas: {count}",
+    "storage": "No se pudieron guardar tus notas aquí. No se eliminó nada.",
+    "invalid": "No se pudieron leer tus notas aquí. No se eliminó nada.",
+    "timeout": "No llegó ninguna nota. No se eliminó nada.",
+    "open": "Abrir tus notas"
   }
 }
